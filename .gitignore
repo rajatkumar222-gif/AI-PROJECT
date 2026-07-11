@@ -1,0 +1,12 @@
+.venv/
+venv/
+venv_fix/
+venv_scifi/
+
+__pycache__/
+*.pyc
+
+.vscode/
+
+*.log
+*.lnk
